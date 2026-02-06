@@ -117,7 +117,7 @@ GITHUB_TOKEN=ghp-your-github-token-here
 ### Option 1: Web Interface (Recommended)
 
 ```bash
-streamlit run app.py
+python3 -m streamlit run app.py
 ```
 
 This will open a browser at `http://localhost:8501` with an interactive UI.
@@ -291,7 +291,7 @@ Show me trending JavaScript frameworks on GitHub
 ### Streamlit won't start
 - Ensure Streamlit is installed: `pip install streamlit`
 - Check port 8501 is not in use
-- Try: `streamlit run app.py --server.port 8502`
+- Try: `python3 -m streamlit run app.py --server.port 8502`
 
 ---
 
@@ -326,4 +326,4 @@ This is a learning project demonstrating multi-agent architecture. Suggestions a
 
 **Mental Model:** Think (Planner) → Act (Executor) → Check (Verifier)
 
-**Run with:** `streamlit run app.py` or `python main.py`
+**Run with:** `python3 -m streamlit run app.py` or `python main.py`

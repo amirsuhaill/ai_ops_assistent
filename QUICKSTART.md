@@ -24,7 +24,7 @@ cp .env.example .env
 ### Step 3: Run the Application
 ```bash
 # Web Interface (Recommended)
-streamlit run app.py
+python3 -m streamlit run app.py
 
 # OR Command Line
 python main.py
@@ -69,7 +69,7 @@ Your Request
 → Check your `OPENWEATHER_API_KEY` in `.env`
 
 **Port already in use**
-→ Try: `streamlit run app.py --server.port 8502`
+→ Try: `python3 -m streamlit run app.py --server.port 8502`
 
 ---
 
